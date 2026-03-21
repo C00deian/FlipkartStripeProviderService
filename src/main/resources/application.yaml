@@ -1,0 +1,13 @@
+spring:
+  application:
+    name: stripe-provider-service
+  profiles:
+    active: @spring.profiles.active@
+server:
+  port: 8087
+
+springdoc:
+  api-docs:
+    enabled: true
+  swagger-ui:
+    enabled: true

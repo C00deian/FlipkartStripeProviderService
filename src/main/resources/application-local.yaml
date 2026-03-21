@@ -1,0 +1,8 @@
+spring:
+  application:
+    name: stripe-provider-service
+stripe:
+    api:
+      key: sk_test_51RSdyRHIhRWylB8yeuOkRULSXBueqytYeqOpKqOU8WSE8nYsVD9jC41mkFQ4cN69EmHIDoXelJPS947MtDMASu6b00YlahGxUX
+    create:
+      session-url: https://api.stripe.com/v1/checkout/sessions
