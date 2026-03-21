@@ -1,8 +1,13 @@
 spring:
   application:
     name: stripe-provider-service
+
   profiles:
-    active: @spring.profiles.active@
+    active: local
+
+  config:
+    import: "configserver:http://localhost:8888"
+
 server:
   port: 8087
 
