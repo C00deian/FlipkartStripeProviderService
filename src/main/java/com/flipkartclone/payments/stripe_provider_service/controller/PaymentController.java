@@ -19,11 +19,13 @@ import org.springframework.web.bind.annotation.RestController;
 @Slf4j
 public class PaymentController {
 
+
+
     private final PaymentService paymentService;
 
     @PostMapping
     public ResponseEntity<PaymentResponse> createPayments( @Valid @RequestBody CreatePaymentRequest createPaymentRequest) {
-
+        log.info("this log is just for testing purpose");
         var response = paymentService.createPayment(createPaymentRequest);
         log.info("Payment created successfully. sessionId={}", response.getSessionId());
         return  ResponseEntity.ok(response);
